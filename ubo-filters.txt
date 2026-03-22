@@ -1,0 +1,28 @@
+! Jan 20, 2026 https://discord.com
+discord.com##[class*="avatarDecorationContainer"]
+discord.com##[class*="avatarDecoration"]
+
+! Feb 13, 2026 https://boards.4chan.org
+||s.4cdn.org/image/contest_banners/*$image
+
+! Mar 16, 2026 https://e-hentai.org
+e-hentai.org###img:style(width:unset !important; max-height:90vh)
+
+
+! Jan 19, 2026 https://autofaucet.dutchycorp.space
+autofaucet.dutchycorp.space##[href^="https://bitcotasks.com/popads.php"]
+
+! Feb 7, 2026 https://autofaucet.dutchycorp.space
+autofaucet.dutchycorp.space##.animated.faa-vertical.center-align.bold.card.gradient-span
+
+! Mar 15, 2026 https://autofaucet.dutchycorp.space
+autofaucet.dutchycorp.space##.sticky-ad-728x90.hide-on-med-and-down
+
+! Mar 20, 2026 https://autofaucet.dutchycorp.space
+autofaucet.dutchycorp.space##div.xl6.l12.m12.s12.col:nth-of-type(1) > div.center-align:nth-of-type(2) > center
+
+
+autofaucet.dutchycorp.space###claim_boosted:style(display: inherit !important)
+
+! replace the obnoxious loud ear raping sound
+||://https://autofaucet.dutchycorp.space/ding.mp3$redirect=noopmp3-0.5s
