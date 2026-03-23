@@ -21,12 +21,17 @@ autofaucet.dutchycorp.space##.sticky-ad-728x90.hide-on-med-and-down
 ! Mar 20, 2026 https://autofaucet.dutchycorp.space
 autofaucet.dutchycorp.space##div.xl6.l12.m12.s12.col:nth-of-type(1) > div.center-align:nth-of-type(2) > center
 
+||s.4cdn.org/image/xmashat.gif
 
 autofaucet.dutchycorp.space###claim_boosted:style(display: inherit !important)
 
 ! replace the obnoxious loud ear raping sound
 ||://https://autofaucet.dutchycorp.space/ding.mp3$redirect=noopmp3-0.5s
 
+hashvault.pro##.progress:style(background-color: rgba(54, 78, 54, 0.5) !important)
+hashvault.pro##.balance-progress-wrapper:style(background-color: rgba(63, 240, 63, 0.63)!important)
+
+ayet.io
 atomicwallet.io
 bantubet.co.ao
 bitcotasks.com
